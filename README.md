@@ -5,34 +5,42 @@ MSc Pharmacology and Drug Discovery at Coventry University, graduating January
 
 I work on the data side of drug safety and early discovery: adverse event
 reporting data, disproportionality analysis, molecular docking, and the
-statistics behind both.
+statistics behind both. Most of what I know about those statistics I learned by
+implementing them and then finding out where my implementation was wrong.
 
 ## Projects
 
-**[faers-signal-detection](https://github.com/Rambansal-pharm/faers-signal-detection)**
-Disproportionality analysis of FDA adverse event reports. PRR, ROR and
-information component computed from first principles and cross-checked against
-the `pvda` package, with the cleaning decisions documented and negative controls
-built into the design. R.
+[faers-signal-detection](https://github.com/Rambansal-pharm/faers-signal-detection)
+— disproportionality analysis of FDA adverse event reports. I compute PRR, ROR
+and the information component from the published formulas, check them against
+the `pvda` package, and run negative controls alongside the events of interest
+so a broken denominator shows up instead of hiding. The cleaning decisions are
+written down with what each one cost in records, including a drug-name field
+choice that would have thrown the denominator out tenfold had I got it wrong.
+Written in R.
 
-**[sars-cov2-mpro-virtual-screening](https://github.com/Rambansal-pharm/sars-cov2-mpro-virtual-screening)**
-Structure-based virtual screening against SARS-CoV-2 main protease (PDB 6LU7),
-covering ligand retrieval, drug-likeness filtering, docking and interaction
-analysis. AutoDock Vina, PyRx, SwissADME, Discovery Studio.
+[sars-cov2-mpro-virtual-screening](https://github.com/Rambansal-pharm/sars-cov2-mpro-virtual-screening)
+— structure-based virtual screening against SARS-CoV-2 main protease
+(PDB 6LU7): ligand retrieval, Lipinski filtering, docking, and per-residue
+contact analysis. Nirmatrelvir came out top as a positive control, the protocol
+validation redock did not pass, and the README explains why rather than leaving
+it out. AutoDock Vina, PyRx, SwissADME, Discovery Studio.
 
 ## Background
 
-- MSc research project on blood lipids and cardiovascular function: 38
-  participants recruited and screened, 33 analysed, statistics in R and SPSS
-- Grant proposal on GLP-1R agonist optimisation: cAMP concentration-response
-  assays, cytotoxicity, therapeutic index, molecular docking
-- Virtual internships in computer-aided drug design and in pharmacovigilance
-- Nine months in community pharmacy, dispensing under supervision
+My MSc research project is on blood lipids and cardiovascular function: I
+recruited and screened 38 participants, analysed 33, and did the statistics in
+R and SPSS. Before that I wrote a grant proposal on GLP-1R agonist
+optimisation, covering cAMP concentration-response assays, cytotoxicity,
+therapeutic index and molecular docking. I have also completed virtual
+internships in computer-aided drug design and in pharmacovigilance, and spent
+nine months dispensing in community pharmacy under supervision.
 
 ## Tools
 
-R, SPSS, Excel, Power BI, AutoDock Vina, PyRx, SwissADME, Discovery Studio,
-PubChem
+R and SPSS for statistics, Power BI and Excel for exploratory work, and
+AutoDock Vina, PyRx, SwissADME, Discovery Studio and PubChem for the
+computational chemistry.
 
 ## Looking for
 
