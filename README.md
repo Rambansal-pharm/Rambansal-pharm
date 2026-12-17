@@ -28,9 +28,10 @@ it out. AutoDock Vina, PyRx, SwissADME, Discovery Studio.
 
 ## Background
 
-My MSc research project is on blood lipids and cardiovascular function: I
-recruited and screened 38 participants, analysed 33, and did the statistics in
-R and SPSS. Before that I wrote a grant proposal on GLP-1R agonist
+My MSc research project examined how blood lipids relate to components of the
+cardiac cycle: a cross-sectional study in 33 adult men, where I collected the
+anthropometry, blood pressure, finger-prick lipid and glucose panels and
+resting 12-lead ECGs myself and analysed them in SPSS. Before that I wrote a grant proposal on GLP-1R agonist
 optimisation, covering cAMP concentration-response assays, cytotoxicity,
 therapeutic index and molecular docking. I have also completed virtual
 internships in computer-aided drug design and in pharmacovigilance, and spent
@@ -38,9 +39,8 @@ nine months dispensing in community pharmacy under supervision.
 
 ## Tools
 
-R and SPSS for statistics, Power BI and Excel for exploratory work, and
-AutoDock Vina, PyRx, SwissADME, Discovery Studio and PubChem for the
-computational chemistry.
+SPSS and R for statistics, Excel for data handling, and AutoDock Vina, PyRx,
+SwissADME, Discovery Studio and PubChem for the computational chemistry.
 
 ## Looking for
 
