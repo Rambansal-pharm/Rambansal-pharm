@@ -24,7 +24,7 @@ Written in R.
 (PDB 6LU7): ligand retrieval, Lipinski filtering, docking, and per-residue
 contact analysis. Nirmatrelvir came out top as a positive control, the protocol
 validation redock did not pass, and the README explains why rather than leaving
-it out. AutoDock Vina, PyRx, SwissADME, Discovery Studio.
+it out. AutoDock Vina, Open Babel, RDKit, Python and R.
 
 ## Background
 
@@ -41,10 +41,10 @@ nine months dispensing in community pharmacy under supervision.
 
 ## Tools
 
-IBM SPSS Statistics for the dissertation analysis, R for the FAERS
-disproportionality work, Excel for data handling, Zotero for references, and
-AutoDock Vina, PyRx, SwissADME, Discovery Studio and PubChem for the
-computational chemistry.
+IBM SPSS Statistics and Excel for the dissertation. R for the FAERS
+disproportionality pipeline. Python, AutoDock Vina, Open Babel and RDKit for
+the docking repository. PyRx, SwissADME and Discovery Studio from MSc
+coursework in computer-aided drug design. PubChem and Zotero throughout.
 
 ## Looking for
 
