@@ -29,18 +29,22 @@ it out. AutoDock Vina, PyRx, SwissADME, Discovery Studio.
 ## Background
 
 My MSc research project examined how blood lipids relate to components of the
-cardiac cycle: a cross-sectional study in 33 adult men, where I collected the
-anthropometry, blood pressure, finger-prick lipid and glucose panels and
-resting 12-lead ECGs myself and analysed them in SPSS. Before that I wrote a grant proposal on GLP-1R agonist
-optimisation, covering cAMP concentration-response assays, cytotoxicity,
-therapeutic index and molecular docking. I have also completed virtual
+cardiac cycle: a cross-sectional study in 33 adult men, run under university
+ethical approval. I collected the anthropometry, blood pressure, finger-prick
+lipid and glucose panels and resting 12-lead ECGs myself. Data were entered in
+Microsoft Excel and analysed in IBM SPSS Statistics v31, with references in
+Zotero and the graphical abstract in BioRender. Before that I wrote a grant
+proposal on GLP-1R agonist optimisation, covering cAMP concentration-response
+assays, cytotoxicity, therapeutic index and molecular docking. I have also completed virtual
 internships in computer-aided drug design and in pharmacovigilance, and spent
 nine months dispensing in community pharmacy under supervision.
 
 ## Tools
 
-SPSS and R for statistics, Excel for data handling, and AutoDock Vina, PyRx,
-SwissADME, Discovery Studio and PubChem for the computational chemistry.
+IBM SPSS Statistics for the dissertation analysis, R for the FAERS
+disproportionality work, Excel for data handling, Zotero for references, and
+AutoDock Vina, PyRx, SwissADME, Discovery Studio and PubChem for the
+computational chemistry.
 
 ## Looking for
 
