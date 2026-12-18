@@ -31,6 +31,8 @@ and favipiravir second from bottom as the negative. The protocol-validation
 redock did not pass, and the write-up explains why rather than leaving it out.
 AutoDock Vina, Open Babel, RDKit, Python, R.
 
+- **A Review on Stroke** (Jan–Jul 2025) — Literature review of stroke pathophysiology, current treatments (IV thrombolysis, endovascular thrombectomy) and advanced drug-delivery approaches including nanoparticles, exosomes and blood–brain barrier crossing methods.
+
 ## Research
 
 **MSc research project: association between blood lipids and components of the
