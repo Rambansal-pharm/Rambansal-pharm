@@ -12,15 +12,9 @@ implementing them and then finding out where my implementation was wrong.
 
 **[faers-signal-detection](https://github.com/Rambansal-pharm/faers-signal-detection)**
 
-Disproportionality analysis of FDA adverse event reports, run against 20.7
-million records through the openFDA API. PRR, ROR and the information component
-computed from the published formulas and checked against the `pvda` package,
-with negative controls built into the design so a broken denominator shows up
-instead of hiding. Detection performance measured against a reference set
-verified line by line against the product label. Cleaning decisions recorded
-with what each one cost in records, including a drug-name field choice that
-would have thrown the denominator out tenfold. Mapped throughout to GVP Module
-IX. R.
+- **Scale/methods:** Disproportionality analysis of FDA adverse event reports, run against 20.7 million records through the openFDA API. PRR, ROR and the information component computed from the published formulas.
+- **Validation:** Checked against the `pvda` package, with negative controls built into the design so a broken denominator shows up instead of hiding. Detection performance measured against a reference set verified line by line against the product label. Cleaning decisions recorded with what each one cost in records, including a drug-name field choice that would have thrown the denominator out tenfold.
+- **Relevance:** Mapped throughout to GVP Module IX. R.
 
 **[sars-cov2-mpro-virtual-screening](https://github.com/Rambansal-pharm/sars-cov2-mpro-virtual-screening)**
 
@@ -31,6 +25,7 @@ and favipiravir second from bottom as the negative. The protocol-validation
 redock did not pass, and the write-up explains why rather than leaving it out.
 AutoDock Vina, Open Babel, RDKit, Python, R.
 
+- **MSc research project: association between blood lipids and components of the cardiac cycle** (MSc study, not industry or trial experience) — a cross-sectional study in 33 adult men under university ethical approval. I ran the sessions myself and analysed the data in IBM SPSS Statistics v31. See [Research](#research) below.
 - **A Review on Stroke** (Jan–Jul 2025) — Literature review of stroke pathophysiology, current treatments (IV thrombolysis, endovascular thrombectomy) and advanced drug-delivery approaches including nanoparticles, exosomes and blood–brain barrier crossing methods.
 
 ## Research
