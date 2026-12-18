@@ -25,7 +25,7 @@ and favipiravir second from bottom as the negative. The protocol-validation
 redock did not pass, and the write-up explains why rather than leaving it out.
 AutoDock Vina, Open Babel, RDKit, Python, R.
 
-- **MSc research project: association between blood lipids and components of the cardiac cycle** (MSc study, not industry or trial experience) — a cross-sectional study in 33 adult men under university ethical approval. I ran the sessions myself and analysed the data in IBM SPSS Statistics v31. See [Research](#research) below.
+- **MSc research project: association between blood lipids and components of the cardiac cycle** (Sep–Dec 2026) (MSc study, not industry or trial experience) — a cross-sectional study in 33 adult men under university ethical approval. I ran the sessions myself and analysed the data in IBM SPSS Statistics v31. See [Research](#research) below.
 - **A Review on Stroke** (Jan–Jul 2025) — Literature review of stroke pathophysiology, current treatments (IV thrombolysis, endovascular thrombectomy) and advanced drug-delivery approaches including nanoparticles, exosomes and blood–brain barrier crossing methods.
 
 ## Research
