@@ -47,7 +47,7 @@ class the FAERS analysis later looked at from the safety end.
 Virtual internships in pharmacovigilance and in computer-aided drug design,
 with training on Oracle Argus, ARISg and Medidata Rave. Pfizer UK's Molecule to
 Market simulation, covering health economics, reimbursement and market access
-under UK compliance rules. Nine months dispensing in community pharmacy under
+under UK compliance rules. Quality Control Assistant at Otsuka Pharmaceuticals, Gurgaon (Feb 2023-May 2024), through Vermillion agency, providing quality control support in a pharmaceutical manufacturing environment. Nine months dispensing in community pharmacy under
 supervision, running stock, batch and expiry control.
 
 ## Tools
