@@ -1,7 +1,7 @@
 # Ram Bansal
 
 MSc Pharmacology and Drug Discovery at Coventry University, graduating January
-2027. Pharmacy graduate.
+2027 (expected Merit). Pharmacy graduate. Quality Control Assistant at Otsuka Pharmaceuticals, Gurgaon (Feb 2023-May 2024), through Vermillion agency, providing quality control support in a pharmaceutical manufacturing environment. NIHR GCP E6(R3) certified.
 
 I work on the data side of the drug lifecycle: adverse event reporting and
 signal detection, clinical measurement, and molecular docking. What connects
@@ -59,7 +59,7 @@ coursework. PubChem and Zotero throughout.
 
 ## Looking for
 
-Graduate roles in pharmacovigilance, clinical research, regulatory affairs,
+Graduate roles in pharmacovigilance, clinical research, quality control, regulatory affairs,
 medical affairs or drug discovery data analysis, in the UK. Available full time
 from January 2027.
 
