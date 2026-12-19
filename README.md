@@ -60,7 +60,7 @@ coursework. PubChem and Zotero throughout.
 ## Looking for
 
 Graduate roles in pharmacovigilance, clinical research, quality control, regulatory affairs,
-medical affairs or drug discovery data analysis, in the UK. Available full time
+medical affairs or drug discovery data analysis, in the UK. I bring quality control support experience as a Quality Control Assistant at Otsuka Pharmaceuticals, Gurgaon (Feb 2023-May 2024), through Vermillion agency. Right to work: after completing my course, I will apply for the Graduate Route, which allows 18 months of full-time work in the UK. Available full time
 from January 2027.
 
 [LinkedIn](https://www.linkedin.com/in/ram-bansal-1209551b5) ·
