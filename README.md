@@ -50,6 +50,8 @@ Market simulation, covering health economics, reimbursement and market access
 under UK compliance rules. Quality Control Assistant at Otsuka Pharmaceuticals, Gurgaon (Feb 2023-May 2024), through Vermillion agency, providing quality control support in a pharmaceutical manufacturing environment. Nine months dispensing in community pharmacy under
 supervision, running stock, batch and expiry control.
 
+**Volunteering:** Volunteer, Cancer Research UK (Sep 2026). Supported participants at a fundraising event and worked with other volunteers during the event.
+
 ## Tools
 
 IBM SPSS Statistics and Excel for the dissertation. R for the FAERS
